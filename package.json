@@ -1,0 +1,15 @@
+{
+  "name": "@velutinous/rewindci",
+  "version": "0.1.0",
+  "description": "Rewind a failed GitHub Actions job onto your machine: rebuild it in a local container from the run URL and get an honest verdict on whether it reproduced.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Luca",
+  "homepage": "https://github.com/velutinous/rewindci",
+  "repository": { "type": "git", "url": "https://github.com/velutinous/rewindci.git" },
+  "bin": { "rewindci": "bin/rewindci.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "keywords": ["github-actions", "ci", "reproduce", "debugging", "claude-code", "skill"],
+  "files": ["lib", "bin", "examples", "skills", "commands", ".claude-plugin"]
+}
