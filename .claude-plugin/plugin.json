@@ -1,0 +1,9 @@
+{
+  "name": "rewindci",
+  "description": "Rebuild a failed GitHub Actions job on your machine from its run address and get an honest verdict on whether the failure reproduced, before Claude tries to fix it.",
+  "version": "0.1.0",
+  "author": { "name": "Luca" },
+  "homepage": "https://github.com/velutinous/rewindci",
+  "keywords": ["github-actions", "ci", "reproduce", "debugging", "skill"],
+  "network": { "hosts": ["api.github.com", "github.com"] }
+}

@@ -1,0 +1,20 @@
+{
+  "owner": "example",
+  "repo": "basket",
+  "runId": "1000000001",
+  "jobId": "2000000002",
+  "cloneUrl": "https://github.com/example/basket.git",
+  "run": { "head_sha": "0000000000000000000000000000000000000000", "head_branch": "main", "event": "push", "path": ".github/workflows/ci.yml", "run_attempt": 1, "conclusion": "failure" },
+  "jobs": [
+    { "id": 2000000001, "name": "test (20)", "conclusion": "failure", "steps": [] },
+    { "id": 2000000002, "name": "test (22)", "conclusion": "failure", "steps": [
+      { "number": 1, "name": "Set up job", "conclusion": "success" },
+      { "number": 2, "name": "Run actions/checkout@v4", "conclusion": "success" },
+      { "number": 3, "name": "Run actions/setup-node@v4", "conclusion": "success" },
+      { "number": 4, "name": "Lint", "conclusion": "success" },
+      { "number": 5, "name": "Test", "conclusion": "failure" },
+      { "number": 6, "name": "Run actions/upload-artifact@v4", "conclusion": "success" },
+      { "number": 7, "name": "Complete job", "conclusion": "success" }
+    ] }
+  ]
+}

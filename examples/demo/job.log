@@ -1,0 +1,57 @@
+2026-01-12T10:00:06.0130000Z ##[group]Run actions/checkout@v4
+2026-01-12T10:00:06.0260000Z ##[endgroup]
+2026-01-12T10:00:06.0390000Z ##[group]Run actions/setup-node@v4
+2026-01-12T10:00:06.0520000Z ##[endgroup]
+2026-01-12T10:00:06.0650000Z ##[group]Run node --check src/discount.js
+2026-01-12T10:00:06.0780000Z ##[endgroup]
+2026-01-12T10:00:06.0910000Z ##[group]Run npm test
+2026-01-12T10:00:06.1040000Z [36;1mnpm test[0m
+2026-01-12T10:00:06.1170000Z shell: /usr/bin/bash -e {0}
+2026-01-12T10:00:06.1300000Z ##[endgroup]
+2026-01-12T10:00:06.1430000Z 
+2026-01-12T10:00:06.1560000Z > basket@1.0.0 test
+2026-01-12T10:00:06.1690000Z > node --test test/discount.test.js
+2026-01-12T10:00:06.1820000Z 
+2026-01-12T10:00:06.1950000Z TAP version 13
+2026-01-12T10:00:06.2080000Z # Subtest: nine items pay full price
+2026-01-12T10:00:06.2210000Z ok 1 - nine items pay full price
+2026-01-12T10:00:06.2340000Z   ---
+2026-01-12T10:00:06.2470000Z   duration_ms: 0.596264
+2026-01-12T10:00:06.2600000Z   type: 'test'
+2026-01-12T10:00:06.2730000Z   ...
+2026-01-12T10:00:06.2860000Z # Subtest: the tenth item earns ten percent off
+2026-01-12T10:00:06.2990000Z not ok 2 - the tenth item earns ten percent off
+2026-01-12T10:00:06.3120000Z   ---
+2026-01-12T10:00:06.3250000Z   duration_ms: 0.62685
+2026-01-12T10:00:06.3380000Z   type: 'test'
+2026-01-12T10:00:06.3510000Z   location: '/home/runner/work/basket/basket/test/discount.test.js:6:1'
+2026-01-12T10:00:06.3640000Z   failureType: 'testCodeFailure'
+2026-01-12T10:00:06.3770000Z   error: |-
+2026-01-12T10:00:06.3900000Z     Expected values to be strictly equal:
+2026-01-12T10:00:06.4030000Z     
+2026-01-12T10:00:06.4160000Z     1000 !== 900
+2026-01-12T10:00:06.4290000Z     
+2026-01-12T10:00:06.4420000Z   code: 'ERR_ASSERTION'
+2026-01-12T10:00:06.4550000Z   name: 'AssertionError'
+2026-01-12T10:00:06.4680000Z   expected: 900
+2026-01-12T10:00:06.4810000Z   actual: 1000
+2026-01-12T10:00:06.4940000Z   operator: 'strictEqual'
+2026-01-12T10:00:06.5070000Z   stack: |-
+2026-01-12T10:00:06.5200000Z     TestContext.<anonymous> (file:///home/runner/work/basket/basket/test/discount.test.js:6:59)
+2026-01-12T10:00:06.5330000Z     Test.runInAsyncScope (node:async_hooks:214:14)
+2026-01-12T10:00:06.5460000Z     Test.run (node:internal/test_runner/test:1047:25)
+2026-01-12T10:00:06.5590000Z     Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+2026-01-12T10:00:06.5720000Z     Test.postRun (node:internal/test_runner/test:1173:19)
+2026-01-12T10:00:06.5850000Z     Test.run (node:internal/test_runner/test:1101:12)
+2026-01-12T10:00:06.5980000Z     async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+2026-01-12T10:00:06.6110000Z   ...
+2026-01-12T10:00:06.6240000Z 1..2
+2026-01-12T10:00:06.6370000Z # tests 2
+2026-01-12T10:00:06.6500000Z # suites 0
+2026-01-12T10:00:06.6630000Z # pass 1
+2026-01-12T10:00:06.6760000Z # fail 1
+2026-01-12T10:00:06.6890000Z # cancelled 0
+2026-01-12T10:00:06.7020000Z # skipped 0
+2026-01-12T10:00:06.7150000Z # todo 0
+2026-01-12T10:00:06.7280000Z # duration_ms 52.140636
+2026-01-12T10:00:06.7410000Z ##[error]Process completed with exit code 1.
